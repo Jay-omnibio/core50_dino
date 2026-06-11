@@ -1,0 +1,12 @@
+{
+  "mode": "category",
+  "n_videos": 50,
+  "n_seconds": 500,
+  "vote_per_second": 5,
+  "interval_s": 1.0,
+  "accuracy_per_second": {
+    "display_label": 0.958,
+    "category": 0.958
+  },
+  "confident_fraction": 0.9
+}

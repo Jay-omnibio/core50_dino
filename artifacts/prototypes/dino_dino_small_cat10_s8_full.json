@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "embed": "dino_small",
+    "use_bbox": false,
+    "clip_stride": 8
+  },
+  "category_names": [
+    "plug_adapter",
+    "mobile_phone",
+    "scissor",
+    "light_bulb",
+    "can",
+    "glasses",
+    "ball",
+    "marker",
+    "cup",
+    "remote_control"
+  ]
+}

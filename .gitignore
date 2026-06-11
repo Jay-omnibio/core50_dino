@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+outputs/
+*.log
+
+# keep artifacts/ tracked (prototypes, sample video, cache)
